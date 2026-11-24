@@ -109,6 +109,28 @@ describe('catalog cards at full value (hand-computed)', () => {
     ['bofa-atmos-summit', 39500, 3000],
     // The companion fare is its only perk
     ['bofa-atmos-ascent', 9500, 0],
+    // Business batch. 240 flexible ($20/month) + 155 Walmart+ (12.95×12 = 155.40 -> 155)
+    // + 300 ChatGPT Business + 150 Squarespace
+    ['amex-business-gold', 37500, 84500],
+    // Only the free night, which has no face value
+    ['amex-marriott-business', 12500, 0],
+    // 200 flight credit (after $10k spend) + 150 Delta Stays + 120 rideshare ($10/month)
+    ['amex-delta-gold-business', 15000, 47000],
+    // 200 Delta Stays + 120 Resy ($10/month) + 120 rideshare + 30 Global Entry
+    ['amex-delta-platinum-business', 35000, 47000],
+    // 250 Delta Stays + 240 Resy ($20/month) + 120 rideshare + 30 Global Entry
+    ['amex-delta-reserve-business', 65000, 64000],
+    // 125 United travel (after 5 flights) + 100 United Hotels + 100 JSX + 25 FareLock
+    // + 100 rideshare + 50 Avis/Budget + 120 Instacart
+    ['chase-united-business', 15000, 62000],
+    // 200 Renowned Hotels + 200 JSX + 50 FareLock + 150 rideshare + 100 Avis/Budget + 240 Instacart
+    ['chase-united-club-business', 69500, 94000],
+    // 50 Business Travel + 50 advertising/software + 30 Global Entry
+    ['capital-one-venture-business', 9500, 13000],
+    // No credits; the fee is refunded after $150k spend, which isn't assumed
+    ['capital-one-spark-cash-plus', 15000, 0],
+    // Only the companion certificate, which has no face value
+    ['citi-aadvantage-business', 9900, 0],
   ])('%s: fee %d, face value %d', (id, fee, face) => {
     const c = card(id);
     const s = summarizeCard(c, { perks: applyPreset(c, {}, 'face') }, '2026-11-08');
