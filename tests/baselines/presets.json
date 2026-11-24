@@ -14,6 +14,10 @@
         "realized": "$3,429",
         "effective": "-$2,534"
       },
+      "amex-business-gold": {
+        "realized": "$845",
+        "effective": "-$470"
+      },
       "amex-blue-cash-preferred": {
         "realized": "$120",
         "effective": "-$25"
@@ -34,6 +38,10 @@
         "realized": "$330",
         "effective": "$320"
       },
+      "amex-marriott-business": {
+        "realized": "$0",
+        "effective": "$125"
+      },
       "amex-delta-reserve": {
         "realized": "$590",
         "effective": "$60"
@@ -45,6 +53,18 @@
       "amex-delta-gold": {
         "realized": "$420",
         "effective": "-$270"
+      },
+      "amex-delta-reserve-business": {
+        "realized": "$640",
+        "effective": "$10"
+      },
+      "amex-delta-platinum-business": {
+        "realized": "$470",
+        "effective": "-$120"
+      },
+      "amex-delta-gold-business": {
+        "realized": "$470",
+        "effective": "-$320"
       },
       "chase-sapphire-preferred": {
         "realized": "$550",
@@ -78,6 +98,14 @@
         "realized": "$560",
         "effective": "-$410"
       },
+      "chase-united-club-business": {
+        "realized": "$940",
+        "effective": "-$245"
+      },
+      "chase-united-business": {
+        "realized": "$620",
+        "effective": "-$470"
+      },
       "chase-marriott-boundless": {
         "realized": "$100",
         "effective": "-$5"
@@ -106,6 +134,14 @@
         "realized": "$30",
         "effective": "$65"
       },
+      "capital-one-venture-business": {
+        "realized": "$130",
+        "effective": "-$35"
+      },
+      "capital-one-spark-cash-plus": {
+        "realized": "$0",
+        "effective": "$150"
+      },
       "citi-strata-elite": {
         "realized": "$730",
         "effective": "-$135"
@@ -117,6 +153,10 @@
       "citi-aadvantage-executive": {
         "realized": "$1,130",
         "effective": "-$435"
+      },
+      "citi-aadvantage-business": {
+        "realized": "$0",
+        "effective": "$99"
       },
       "bofa-premium-rewards-elite": {
         "realized": "$480",
@@ -160,6 +200,10 @@
         "realized": "$1,715",
         "effective": "-$820"
       },
+      "amex-business-gold": {
+        "realized": "$423",
+        "effective": "-$48"
+      },
       "amex-blue-cash-preferred": {
         "realized": "$60",
         "effective": "$35"
@@ -180,6 +224,10 @@
         "realized": "$165",
         "effective": "$485"
       },
+      "amex-marriott-business": {
+        "realized": "$0",
+        "effective": "$125"
+      },
       "amex-delta-reserve": {
         "realized": "$295",
         "effective": "$355"
@@ -191,6 +239,18 @@
       "amex-delta-gold": {
         "realized": "$210",
         "effective": "-$60"
+      },
+      "amex-delta-reserve-business": {
+        "realized": "$320",
+        "effective": "$330"
+      },
+      "amex-delta-platinum-business": {
+        "realized": "$235",
+        "effective": "$115"
+      },
+      "amex-delta-gold-business": {
+        "realized": "$235",
+        "effective": "-$85"
       },
       "chase-sapphire-preferred": {
         "realized": "$275",
@@ -224,6 +284,14 @@
         "realized": "$280",
         "effective": "-$130"
       },
+      "chase-united-club-business": {
+        "realized": "$470",
+        "effective": "$225"
+      },
+      "chase-united-business": {
+        "realized": "$311",
+        "effective": "-$161"
+      },
       "chase-marriott-boundless": {
         "realized": "$50",
         "effective": "$45"
@@ -252,6 +320,14 @@
         "realized": "$15",
         "effective": "$80"
       },
+      "capital-one-venture-business": {
+        "realized": "$65",
+        "effective": "$30"
+      },
+      "capital-one-spark-cash-plus": {
+        "realized": "$0",
+        "effective": "$150"
+      },
       "citi-strata-elite": {
         "realized": "$365",
         "effective": "$230"
@@ -263,6 +339,10 @@
       "citi-aadvantage-executive": {
         "realized": "$565",
         "effective": "$130"
+      },
+      "citi-aadvantage-business": {
+        "realized": "$0",
+        "effective": "$99"
       },
       "bofa-premium-rewards-elite": {
         "realized": "$240",
@@ -306,6 +386,10 @@
         "realized": "$1,249",
         "effective": "-$354"
       },
+      "amex-business-gold": {
+        "realized": "$0",
+        "effective": "$375"
+      },
       "amex-blue-cash-preferred": {
         "realized": "$0",
         "effective": "$95"
@@ -326,6 +410,10 @@
         "realized": "$330",
         "effective": "$320"
       },
+      "amex-marriott-business": {
+        "realized": "$0",
+        "effective": "$125"
+      },
       "amex-delta-reserve": {
         "realized": "$590",
         "effective": "$60"
@@ -337,6 +425,18 @@
       "amex-delta-gold": {
         "realized": "$420",
         "effective": "-$270"
+      },
+      "amex-delta-reserve-business": {
+        "realized": "$640",
+        "effective": "$10"
+      },
+      "amex-delta-platinum-business": {
+        "realized": "$470",
+        "effective": "-$120"
+      },
+      "amex-delta-gold-business": {
+        "realized": "$470",
+        "effective": "-$320"
       },
       "chase-sapphire-preferred": {
         "realized": "$250",
@@ -370,6 +470,14 @@
         "realized": "$440",
         "effective": "-$290"
       },
+      "chase-united-club-business": {
+        "realized": "$700",
+        "effective": "-$5"
+      },
+      "chase-united-business": {
+        "realized": "$500",
+        "effective": "-$350"
+      },
       "chase-marriott-boundless": {
         "realized": "$100",
         "effective": "-$5"
@@ -398,6 +506,14 @@
         "realized": "$30",
         "effective": "$65"
       },
+      "capital-one-venture-business": {
+        "realized": "$80",
+        "effective": "$15"
+      },
+      "capital-one-spark-cash-plus": {
+        "realized": "$0",
+        "effective": "$150"
+      },
       "citi-strata-elite": {
         "realized": "$530",
         "effective": "$65"
@@ -409,6 +525,10 @@
       "citi-aadvantage-executive": {
         "realized": "$1,130",
         "effective": "-$435"
+      },
+      "citi-aadvantage-business": {
+        "realized": "$0",
+        "effective": "$99"
       },
       "bofa-premium-rewards-elite": {
         "realized": "$330",
@@ -452,6 +572,10 @@
         "realized": "$0",
         "effective": "$895"
       },
+      "amex-business-gold": {
+        "realized": "$0",
+        "effective": "$375"
+      },
       "amex-blue-cash-preferred": {
         "realized": "$0",
         "effective": "$95"
@@ -472,6 +596,10 @@
         "realized": "$0",
         "effective": "$650"
       },
+      "amex-marriott-business": {
+        "realized": "$0",
+        "effective": "$125"
+      },
       "amex-delta-reserve": {
         "realized": "$0",
         "effective": "$650"
@@ -481,6 +609,18 @@
         "effective": "$350"
       },
       "amex-delta-gold": {
+        "realized": "$0",
+        "effective": "$150"
+      },
+      "amex-delta-reserve-business": {
+        "realized": "$0",
+        "effective": "$650"
+      },
+      "amex-delta-platinum-business": {
+        "realized": "$0",
+        "effective": "$350"
+      },
+      "amex-delta-gold-business": {
         "realized": "$0",
         "effective": "$150"
       },
@@ -516,6 +656,14 @@
         "realized": "$0",
         "effective": "$150"
       },
+      "chase-united-club-business": {
+        "realized": "$0",
+        "effective": "$695"
+      },
+      "chase-united-business": {
+        "realized": "$0",
+        "effective": "$150"
+      },
       "chase-marriott-boundless": {
         "realized": "$0",
         "effective": "$95"
@@ -544,6 +692,14 @@
         "realized": "$0",
         "effective": "$95"
       },
+      "capital-one-venture-business": {
+        "realized": "$0",
+        "effective": "$95"
+      },
+      "capital-one-spark-cash-plus": {
+        "realized": "$0",
+        "effective": "$150"
+      },
       "citi-strata-elite": {
         "realized": "$0",
         "effective": "$595"
@@ -555,6 +711,10 @@
       "citi-aadvantage-executive": {
         "realized": "$0",
         "effective": "$695"
+      },
+      "citi-aadvantage-business": {
+        "realized": "$0",
+        "effective": "$99"
       },
       "bofa-premium-rewards-elite": {
         "realized": "$0",

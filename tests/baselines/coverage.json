@@ -5,7 +5,19 @@
     "functions": 100,
     "statements": 100
   },
+  "src/catalog/cards/amex-business-gold.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
   "src/catalog/cards/amex-business-platinum.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/amex-delta-gold-business.ts": {
     "lines": 100,
     "branches": 100,
     "functions": 100,
@@ -17,7 +29,19 @@
     "functions": 100,
     "statements": 100
   },
+  "src/catalog/cards/amex-delta-platinum-business.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
   "src/catalog/cards/amex-delta-platinum.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/amex-delta-reserve-business.ts": {
     "lines": 100,
     "branches": 100,
     "functions": 100,
@@ -54,6 +78,12 @@
     "statements": 100
   },
   "src/catalog/cards/amex-marriott-brilliant.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/amex-marriott-business.ts": {
     "lines": 100,
     "branches": 100,
     "functions": 100,
@@ -96,6 +126,18 @@
     "statements": 100
   },
   "src/catalog/cards/bofa-premium-rewards.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/capital-one-spark-cash-plus.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/capital-one-venture-business.ts": {
     "lines": 100,
     "branches": 100,
     "functions": 100,
@@ -173,6 +215,18 @@
     "functions": 100,
     "statements": 100
   },
+  "src/catalog/cards/chase-united-business.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/chase-united-club-business.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
   "src/catalog/cards/chase-united-club.ts": {
     "lines": 100,
     "branches": 100,
@@ -186,6 +240,12 @@
     "statements": 100
   },
   "src/catalog/cards/chase-united-quest.ts": {
+    "lines": 100,
+    "branches": 100,
+    "functions": 100,
+    "statements": 100
+  },
+  "src/catalog/cards/citi-aadvantage-business.ts": {
     "lines": 100,
     "branches": 100,
     "functions": 100,

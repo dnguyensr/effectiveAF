@@ -237,6 +237,49 @@
     ]
   },
   {
+    "id": "amex-business-gold",
+    "name": "American Express Business Gold Card",
+    "annualFee": "$375",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "amex-business-gold.flexible",
+        "cadence": "monthly",
+        "perPeriod": "$20",
+        "kind": "flexible",
+        "annualNominal": "$240"
+      },
+      {
+        "id": "amex-business-gold.walmart-plus",
+        "cadence": "monthly",
+        "perPeriod": "$13",
+        "kind": "shopping-membership",
+        "annualNominal": "$155"
+      },
+      {
+        "id": "amex-business-gold.chatgpt",
+        "cadence": "annual",
+        "perPeriod": "$300",
+        "kind": "business-software",
+        "annualNominal": "$300"
+      },
+      {
+        "id": "amex-business-gold.squarespace",
+        "cadence": "annual",
+        "perPeriod": "$150",
+        "kind": "business-software",
+        "annualNominal": "$150"
+      }
+    ],
+    "totalNominal": "$845",
+    "rewardsCurrency": "Membership Rewards points",
+    "earnRates": [
+      "4x Your top 2 of 6 business categories each billing cycle",
+      "3x Flights and prepaid hotels on Amex Travel",
+      "1x Everything else"
+    ]
+  },
+  {
     "id": "amex-blue-cash-preferred",
     "name": "American Express Blue Cash Preferred Card",
     "annualFee": "$95",
@@ -388,6 +431,28 @@
     ]
   },
   {
+    "id": "amex-marriott-business",
+    "name": "American Express Marriott Bonvoy Business Card",
+    "annualFee": "$125",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "amex-marriott-business.free-night",
+        "cadence": "annual",
+        "perPeriod": "$2,000",
+        "kind": "free-night",
+        "annualNominal": "you set (up to $2,000)"
+      }
+    ],
+    "totalNominal": "$0",
+    "rewardsCurrency": "Marriott Bonvoy points",
+    "earnRates": [
+      "6x Marriott Bonvoy hotels",
+      "4x Restaurants worldwide, U.S. gas stations, U.S. wireless phone service and U.S. shipping",
+      "2x Everything else"
+    ]
+  },
+  {
     "id": "amex-delta-reserve",
     "name": "American Express Delta SkyMiles Reserve Card",
     "annualFee": "$650",
@@ -522,6 +587,144 @@
       "2x Delta purchases",
       "2x U.S. restaurants",
       "2x U.S. supermarkets",
+      "1x Everything else"
+    ]
+  },
+  {
+    "id": "amex-delta-reserve-business",
+    "name": "American Express Delta SkyMiles Reserve Business Card",
+    "annualFee": "$650",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "amex-delta-reserve-business.companion",
+        "cadence": "annual",
+        "perPeriod": "$2,000",
+        "kind": "companion-fare",
+        "annualNominal": "you set (up to $2,000)"
+      },
+      {
+        "id": "amex-delta-reserve-business.delta-stays",
+        "cadence": "annual",
+        "perPeriod": "$250",
+        "kind": "hotel",
+        "annualNominal": "$250"
+      },
+      {
+        "id": "amex-delta-reserve-business.resy",
+        "cadence": "monthly",
+        "perPeriod": "$20",
+        "kind": "dining",
+        "annualNominal": "$240"
+      },
+      {
+        "id": "amex-delta-reserve-business.rideshare",
+        "cadence": "monthly",
+        "perPeriod": "$10",
+        "kind": "rideshare",
+        "annualNominal": "$120"
+      },
+      {
+        "id": "amex-delta-reserve-business.global-entry",
+        "cadence": "every-4-years",
+        "perPeriod": "$120",
+        "kind": "trusted-traveler",
+        "annualNominal": "$30"
+      }
+    ],
+    "totalNominal": "$640",
+    "rewardsCurrency": "Delta SkyMiles",
+    "earnRates": [
+      "3x Delta purchases",
+      "1.5x Transit, U.S. shipping and U.S. office supply stores",
+      "1x Everything else"
+    ]
+  },
+  {
+    "id": "amex-delta-platinum-business",
+    "name": "American Express Delta SkyMiles Platinum Business Card",
+    "annualFee": "$350",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "amex-delta-platinum-business.companion",
+        "cadence": "annual",
+        "perPeriod": "$2,000",
+        "kind": "companion-fare",
+        "annualNominal": "you set (up to $2,000)"
+      },
+      {
+        "id": "amex-delta-platinum-business.delta-stays",
+        "cadence": "annual",
+        "perPeriod": "$200",
+        "kind": "hotel",
+        "annualNominal": "$200"
+      },
+      {
+        "id": "amex-delta-platinum-business.resy",
+        "cadence": "monthly",
+        "perPeriod": "$10",
+        "kind": "dining",
+        "annualNominal": "$120"
+      },
+      {
+        "id": "amex-delta-platinum-business.rideshare",
+        "cadence": "monthly",
+        "perPeriod": "$10",
+        "kind": "rideshare",
+        "annualNominal": "$120"
+      },
+      {
+        "id": "amex-delta-platinum-business.global-entry",
+        "cadence": "every-4-years",
+        "perPeriod": "$120",
+        "kind": "trusted-traveler",
+        "annualNominal": "$30"
+      }
+    ],
+    "totalNominal": "$470",
+    "rewardsCurrency": "Delta SkyMiles",
+    "earnRates": [
+      "3x Delta purchases",
+      "3x Hotels",
+      "1.5x Transit, U.S. shipping, and single purchases of $5,000 or more",
+      "1x Everything else"
+    ]
+  },
+  {
+    "id": "amex-delta-gold-business",
+    "name": "American Express Delta SkyMiles Gold Business Card",
+    "annualFee": "$150",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "amex-delta-gold-business.flight-credit",
+        "cadence": "annual",
+        "perPeriod": "$200",
+        "kind": "airline-fees",
+        "annualNominal": "$200"
+      },
+      {
+        "id": "amex-delta-gold-business.delta-stays",
+        "cadence": "annual",
+        "perPeriod": "$150",
+        "kind": "hotel",
+        "annualNominal": "$150"
+      },
+      {
+        "id": "amex-delta-gold-business.rideshare",
+        "cadence": "monthly",
+        "perPeriod": "$10",
+        "kind": "rideshare",
+        "annualNominal": "$120"
+      }
+    ],
+    "totalNominal": "$470",
+    "rewardsCurrency": "Delta SkyMiles",
+    "earnRates": [
+      "2x Delta purchases",
+      "2x U.S. shipping and U.S. advertising in select media",
+      "2x Restaurants",
       "1x Everything else"
     ]
   },
@@ -1007,6 +1210,130 @@
     ]
   },
   {
+    "id": "chase-united-club-business",
+    "name": "Chase United Club Business Card",
+    "annualFee": "$695",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "chase-united-club-business.renowned-hotels",
+        "cadence": "annual",
+        "perPeriod": "$200",
+        "kind": "hotel",
+        "annualNominal": "$200"
+      },
+      {
+        "id": "chase-united-club-business.jsx",
+        "cadence": "annual",
+        "perPeriod": "$200",
+        "kind": "airline-fees",
+        "annualNominal": "$200"
+      },
+      {
+        "id": "chase-united-club-business.farelock",
+        "cadence": "annual",
+        "perPeriod": "$50",
+        "kind": "airline-fees",
+        "annualNominal": "$50"
+      },
+      {
+        "id": "chase-united-club-business.rideshare",
+        "cadence": "annual",
+        "perPeriod": "$150",
+        "kind": "rideshare",
+        "annualNominal": "$150"
+      },
+      {
+        "id": "chase-united-club-business.car-rental",
+        "cadence": "annual",
+        "perPeriod": "$100",
+        "kind": "car-rental",
+        "annualNominal": "$100"
+      },
+      {
+        "id": "chase-united-club-business.instacart",
+        "cadence": "annual",
+        "perPeriod": "$240",
+        "kind": "food-delivery",
+        "annualNominal": "$240"
+      }
+    ],
+    "totalNominal": "$940",
+    "rewardsCurrency": "United MileagePlus miles",
+    "earnRates": [
+      "5x Renowned Hotels and Resorts",
+      "2x United purchases",
+      "1.5x Everything else"
+    ]
+  },
+  {
+    "id": "chase-united-business",
+    "name": "Chase United Business Card",
+    "annualFee": "$150",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "chase-united-business.united-travel",
+        "cadence": "annual",
+        "perPeriod": "$125",
+        "kind": "airline-fees",
+        "annualNominal": "$125"
+      },
+      {
+        "id": "chase-united-business.united-hotels",
+        "cadence": "annual",
+        "perPeriod": "$100",
+        "kind": "hotel",
+        "annualNominal": "$100"
+      },
+      {
+        "id": "chase-united-business.jsx",
+        "cadence": "annual",
+        "perPeriod": "$100",
+        "kind": "airline-fees",
+        "annualNominal": "$100"
+      },
+      {
+        "id": "chase-united-business.farelock",
+        "cadence": "annual",
+        "perPeriod": "$25",
+        "kind": "airline-fees",
+        "annualNominal": "$25"
+      },
+      {
+        "id": "chase-united-business.rideshare",
+        "cadence": "annual",
+        "perPeriod": "$100",
+        "kind": "rideshare",
+        "annualNominal": "$100"
+      },
+      {
+        "id": "chase-united-business.car-rental",
+        "cadence": "annual",
+        "perPeriod": "$50",
+        "kind": "car-rental",
+        "annualNominal": "$50"
+      },
+      {
+        "id": "chase-united-business.instacart",
+        "cadence": "annual",
+        "perPeriod": "$120",
+        "kind": "food-delivery",
+        "annualNominal": "$120"
+      }
+    ],
+    "totalNominal": "$620",
+    "rewardsCurrency": "United MileagePlus miles",
+    "earnRates": [
+      "2x United purchases",
+      "2x Gas stations",
+      "2x Dining",
+      "2x Office supply stores",
+      "2x Local transit",
+      "1x Everything else"
+    ]
+  },
+  {
     "id": "chase-marriott-boundless",
     "name": "Chase Marriott Bonvoy Boundless Card",
     "annualFee": "$95",
@@ -1345,6 +1672,54 @@
     ]
   },
   {
+    "id": "capital-one-venture-business",
+    "name": "Capital One Venture Business",
+    "annualFee": "$95",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "capital-one-venture-business.travel",
+        "cadence": "annual",
+        "perPeriod": "$50",
+        "kind": "travel-general",
+        "annualNominal": "$50"
+      },
+      {
+        "id": "capital-one-venture-business.advertising-software",
+        "cadence": "annual",
+        "perPeriod": "$50",
+        "kind": "business-software",
+        "annualNominal": "$50"
+      },
+      {
+        "id": "capital-one-venture-business.global-entry",
+        "cadence": "every-4-years",
+        "perPeriod": "$120",
+        "kind": "trusted-traveler",
+        "annualNominal": "$30"
+      }
+    ],
+    "totalNominal": "$130",
+    "rewardsCurrency": "Capital One miles",
+    "earnRates": [
+      "5x Hotels, vacation rentals and rental cars via Capital One Business Travel",
+      "2x Everything else"
+    ]
+  },
+  {
+    "id": "capital-one-spark-cash-plus",
+    "name": "Capital One Spark Cash Plus",
+    "annualFee": "$150",
+    "lastVerified": "2026-11-24",
+    "perks": [],
+    "totalNominal": "$0",
+    "rewardsCurrency": "Cash back",
+    "earnRates": [
+      "5x Hotels, vacation rentals and rental cars via Capital One Business Travel",
+      "2x Everything else"
+    ]
+  },
+  {
     "id": "citi-strata-elite",
     "name": "Citi Strata Elite",
     "annualFee": "$595",
@@ -1468,6 +1843,29 @@
     "earnRates": [
       "12x AAdvantage Hotels and Cars bookings",
       "4x American Airlines purchases",
+      "1x Everything else"
+    ]
+  },
+  {
+    "id": "citi-aadvantage-business",
+    "name": "Citi AAdvantage Business Card",
+    "annualFee": "$99",
+    "lastVerified": "2026-11-24",
+    "perks": [
+      {
+        "id": "citi-aadvantage-business.companion",
+        "cadence": "annual",
+        "perPeriod": "$2,000",
+        "kind": "companion-fare",
+        "annualNominal": "you set (up to $2,000)"
+      }
+    ],
+    "totalNominal": "$0",
+    "rewardsCurrency": "AAdvantage miles",
+    "earnRates": [
+      "2x American Airlines purchases",
+      "2x Car rentals and gas stations",
+      "2x Telecommunications, cable and satellite",
       "1x Everything else"
     ]
   },
